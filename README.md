@@ -1,5 +1,7 @@
 # Geometry of the 14-3-3/C-RAF molecular-glue interface
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24920538.svg)](https://doi.org/10.5281/zenodo.24920538)
+
 A retrospective analysis of 19 deposited structures, eight unassayed molecular graphs and public clinical and genetic records. The [manuscript](CRAF_14_3_3_Molecular_Glue_Preprint.md) and [print PDF](CRAF_14_3_3_Molecular_Glue_Preprint.pdf) credit the prior experimental work and document the coordinate and report definitions behind each result.
 
 ## Files
@@ -33,4 +35,4 @@ The input queries require network access on first use. Cached responses and rend
 
 ## Sources and citation
 
-The structure identifiers, ClinicalTrials.gov NCT identifiers and versioned ClinVar accessions are included in the data. PubMed links and DOIs for prior scholarship appear in the manuscript. Original code and manuscript materials are distributed under the [MIT License](LICENSE). For citation metadata see [CITATION.cff](CITATION.cff). A Zenodo DOI is planned at publication.
+The structure identifiers, ClinicalTrials.gov NCT identifiers and versioned ClinVar accessions are included in the data. PubMed links and DOIs for prior scholarship appear in the manuscript. Original code and manuscript materials are distributed under the [MIT License](LICENSE). For citation metadata see [CITATION.cff](CITATION.cff). Archived on Zenodo at [DOI 10.5281/zenodo.24920538](https://doi.org/10.5281/zenodo.24920538).

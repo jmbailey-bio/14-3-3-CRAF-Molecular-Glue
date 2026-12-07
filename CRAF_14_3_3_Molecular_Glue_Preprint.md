@@ -307,7 +307,7 @@ All public-record analyses were assembled for the 7 December 2026 audit. Referen
 
 ## Data and code availability
 
-The intended public repository for version 1.0.0 is [GitHub](https://github.com/jmbailey-bio/14-3-3-CRAF-Molecular-Glue). A Zenodo archive is planned upon publication. The original scripts and manuscript materials are provided under the MIT License. The source PDB records, registry records, ClinVar assertions and openFDA and Open Targets records retain their source attribution. CSV and JSON files record the analyzed snapshot. Repeating a live query after a database update can produce different results.
+The public repository for version 1.0.0 is [GitHub](https://github.com/jmbailey-bio/14-3-3-CRAF-Molecular-Glue) and the permanent Zenodo archive is [DOI 10.5281/zenodo.24920538](https://doi.org/10.5281/zenodo.24920538). The original scripts and manuscript materials are provided under the MIT License. The source PDB records, registry records, ClinVar assertions and openFDA and Open Targets records retain their source attribution. CSV and JSON files record the analyzed snapshot. Repeating a live query after a database update can produce different results.
 
 ## Author contributions
 
