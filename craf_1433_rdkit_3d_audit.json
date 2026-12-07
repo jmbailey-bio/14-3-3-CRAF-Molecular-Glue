@@ -1,0 +1,1794 @@
+{
+  "parent_crystal_controls": {
+    "WPN_31US_crystal": {
+      "prot_min_dist_A": 2.81,
+      "craf_min_dist_A": 3.46,
+      "total_positive_clashes_lt2p5A": 0,
+      "craf_contacts_4p5A": 32,
+      "off_targets": {
+        "ARHG2_31UZ": {
+          "min_dist_A": 3.09,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "KC1A_31VC": {
+          "min_dist_A": 3.56,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "p65_31VD": {
+          "min_dist_A": 3.63,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "H31_31VE": {
+          "min_dist_A": 2.91,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 1
+        },
+        "H31_31VF": {
+          "min_dist_A": 3.09,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "TAZ_31VG": {
+          "min_dist_A": 2.84,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 2
+        }
+      }
+    },
+    "WQN_31UT_crystal": {
+      "prot_min_dist_A": 2.79,
+      "craf_min_dist_A": 3.33,
+      "total_positive_clashes_lt2p5A": 0,
+      "craf_contacts_4p5A": 21,
+      "off_targets": {
+        "ARHG2_31UZ": {
+          "min_dist_A": 2.65,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 2
+        },
+        "KC1A_31VC": {
+          "min_dist_A": 3.84,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "p65_31VD": {
+          "min_dist_A": 2.84,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 1
+        },
+        "H31_31VE": {
+          "min_dist_A": 2.48,
+          "clashes_lt2p5A": 1,
+          "clashes_lt3p0A": 4
+        },
+        "H31_31VF": {
+          "min_dist_A": 3.11,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "TAZ_31VG": {
+          "min_dist_A": 2.49,
+          "clashes_lt2p5A": 1,
+          "clashes_lt3p0A": 4
+        }
+      }
+    }
+  },
+  "analogs": {
+    "CRAF-GLUE-A1": {
+      "cid": 147,
+      "core_rmsd_A": 1.225,
+      "rel_mmff_energy_kcal": 7.05,
+      "d_elec_to_Cys38_SG_A": 3.9,
+      "craf_min_dist_A": 3.19,
+      "prot_min_dist_A": 2.99,
+      "clashes_1433_lt2p5A": 0,
+      "clashes_CRAF_lt2p5A": 0,
+      "total_positive_clashes_lt2p5A": 0,
+      "craf_contacts_4p5A": 40,
+      "rigid_refit": {
+        "feasible": true,
+        "center_displacement_A": 0.0,
+        "angle_deg": 0.0,
+        "six_parameters_A_rad": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_clashes_lt2p5A": 0,
+        "core_rmsd_A": 1.225,
+        "electrophile_sulfur_A": 3.9,
+        "off_target_clashes": {
+          "ARHG2_31UZ": 0,
+          "KC1A_31VC": 0,
+          "p65_31VD": 0,
+          "H31_31VE": 0,
+          "H31_31VF": 0,
+          "TAZ_31VG": 0
+        }
+      },
+      "off_targets": {
+        "ARHG2_31UZ": {
+          "min_dist_A": 3.29,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "KC1A_31VC": {
+          "min_dist_A": 3.83,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "p65_31VD": {
+          "min_dist_A": 4.06,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "H31_31VE": {
+          "min_dist_A": 3.1,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "H31_31VF": {
+          "min_dist_A": 2.83,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 1
+        },
+        "TAZ_31VG": {
+          "min_dist_A": 2.8,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 1
+        }
+      },
+      "off_target_total_clashes_lt2p5A": 0,
+      "off_target_total_clashes_lt3p0A": 2,
+      "alternative_fits": {
+        "heterocycle": {
+          "cid": 21,
+          "core_rmsd_A": 0.388,
+          "rel_mmff_energy_kcal": 7.0,
+          "d_elec_to_Cys38_SG_A": 2.54,
+          "craf_min_dist_A": 2.9,
+          "prot_min_dist_A": 2.23,
+          "clashes_1433_lt2p5A": 1,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 1,
+          "craf_contacts_4p5A": 30,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 2.83,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.88,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 2.99,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 1
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.6,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            },
+            "H31_31VF": {
+              "min_dist_A": 3.13,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.65,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 0,
+          "off_target_total_clashes_lt3p0A": 7
+        },
+        "arylsulfonyl": {
+          "cid": 4,
+          "core_rmsd_A": 0.105,
+          "rel_mmff_energy_kcal": 0.0,
+          "d_elec_to_Cys38_SG_A": 3.43,
+          "craf_min_dist_A": 2.8,
+          "prot_min_dist_A": 2.75,
+          "clashes_1433_lt2p5A": 0,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 0,
+          "craf_contacts_4p5A": 37,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 3.14,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.58,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 3.54,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.83,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 1
+            },
+            "H31_31VF": {
+              "min_dist_A": 3.14,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.89,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 0,
+          "off_target_total_clashes_lt3p0A": 3
+        },
+        "ring_scaffold": {
+          "cid": 115,
+          "core_rmsd_A": 0.408,
+          "rel_mmff_energy_kcal": 7.12,
+          "d_elec_to_Cys38_SG_A": 3.49,
+          "craf_min_dist_A": 3.18,
+          "prot_min_dist_A": 2.61,
+          "clashes_1433_lt2p5A": 0,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 0,
+          "craf_contacts_4p5A": 39,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 3.2,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.61,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 3.58,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.88,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 1
+            },
+            "H31_31VF": {
+              "min_dist_A": 2.96,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 1
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.86,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 0,
+          "off_target_total_clashes_lt3p0A": 4
+        }
+      },
+      "stereo_verified": [
+        "no stereogenic element"
+      ],
+      "canonical_roundtrip": true
+    },
+    "CRAF-GLUE-A2": {
+      "cid": 26,
+      "core_rmsd_A": 1.158,
+      "rel_mmff_energy_kcal": 13.34,
+      "d_elec_to_Cys38_SG_A": 3.92,
+      "craf_min_dist_A": 2.93,
+      "prot_min_dist_A": 2.63,
+      "clashes_1433_lt2p5A": 0,
+      "clashes_CRAF_lt2p5A": 0,
+      "total_positive_clashes_lt2p5A": 0,
+      "craf_contacts_4p5A": 62,
+      "rigid_refit": {
+        "feasible": true,
+        "center_displacement_A": 0.0,
+        "angle_deg": 0.0,
+        "six_parameters_A_rad": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_clashes_lt2p5A": 0,
+        "core_rmsd_A": 1.158,
+        "electrophile_sulfur_A": 3.92,
+        "off_target_clashes": {
+          "ARHG2_31UZ": 0,
+          "KC1A_31VC": 0,
+          "p65_31VD": 0,
+          "H31_31VE": 0,
+          "H31_31VF": 1,
+          "TAZ_31VG": 0
+        }
+      },
+      "off_targets": {
+        "ARHG2_31UZ": {
+          "min_dist_A": 3.25,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "KC1A_31VC": {
+          "min_dist_A": 3.3,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "p65_31VD": {
+          "min_dist_A": 3.91,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "H31_31VE": {
+          "min_dist_A": 2.91,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 1
+        },
+        "H31_31VF": {
+          "min_dist_A": 1.58,
+          "clashes_lt2p5A": 1,
+          "clashes_lt3p0A": 6
+        },
+        "TAZ_31VG": {
+          "min_dist_A": 2.55,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 2
+        }
+      },
+      "off_target_total_clashes_lt2p5A": 1,
+      "off_target_total_clashes_lt3p0A": 9,
+      "alternative_fits": {
+        "heterocycle": {
+          "cid": 119,
+          "core_rmsd_A": 0.029,
+          "rel_mmff_energy_kcal": 1.58,
+          "d_elec_to_Cys38_SG_A": 2.24,
+          "craf_min_dist_A": 2.54,
+          "prot_min_dist_A": 2.24,
+          "clashes_1433_lt2p5A": 2,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 2,
+          "craf_contacts_4p5A": 62,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 3.07,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.34,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 3.34,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.57,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 3
+            },
+            "H31_31VF": {
+              "min_dist_A": 1.95,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 4
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.41,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 5
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 2,
+          "off_target_total_clashes_lt3p0A": 12
+        },
+        "arylsulfonyl": {
+          "cid": 119,
+          "core_rmsd_A": 1.12,
+          "rel_mmff_energy_kcal": 1.58,
+          "d_elec_to_Cys38_SG_A": 3.44,
+          "craf_min_dist_A": 2.83,
+          "prot_min_dist_A": 2.58,
+          "clashes_1433_lt2p5A": 0,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 0,
+          "craf_contacts_4p5A": 44,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 3.15,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.56,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 3.65,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.91,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 1
+            },
+            "H31_31VF": {
+              "min_dist_A": 2.41,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 1
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.84,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 3
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 1,
+          "off_target_total_clashes_lt3p0A": 5
+        },
+        "ring_scaffold": {
+          "cid": 42,
+          "core_rmsd_A": 0.405,
+          "rel_mmff_energy_kcal": 7.08,
+          "d_elec_to_Cys38_SG_A": 3.41,
+          "craf_min_dist_A": 2.96,
+          "prot_min_dist_A": 2.64,
+          "clashes_1433_lt2p5A": 0,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 0,
+          "craf_contacts_4p5A": 54,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 3.2,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.61,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 3.58,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.88,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 1
+            },
+            "H31_31VF": {
+              "min_dist_A": 2.02,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 2
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.86,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 1,
+          "off_target_total_clashes_lt3p0A": 5
+        }
+      },
+      "stereo_verified": [
+        "no stereogenic element"
+      ],
+      "canonical_roundtrip": true
+    },
+    "CRAF-GLUE-A3": {
+      "cid": 78,
+      "core_rmsd_A": 1.173,
+      "rel_mmff_energy_kcal": 6.75,
+      "d_elec_to_Cys38_SG_A": 3.83,
+      "craf_min_dist_A": 2.79,
+      "prot_min_dist_A": 2.6,
+      "clashes_1433_lt2p5A": 0,
+      "clashes_CRAF_lt2p5A": 0,
+      "total_positive_clashes_lt2p5A": 0,
+      "craf_contacts_4p5A": 52,
+      "rigid_refit": {
+        "feasible": true,
+        "center_displacement_A": 0.0,
+        "angle_deg": 0.0,
+        "six_parameters_A_rad": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_clashes_lt2p5A": 0,
+        "core_rmsd_A": 1.173,
+        "electrophile_sulfur_A": 3.83,
+        "off_target_clashes": {
+          "ARHG2_31UZ": 0,
+          "KC1A_31VC": 0,
+          "p65_31VD": 0,
+          "H31_31VE": 0,
+          "H31_31VF": 0,
+          "TAZ_31VG": 0
+        }
+      },
+      "off_targets": {
+        "ARHG2_31UZ": {
+          "min_dist_A": 3.24,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "KC1A_31VC": {
+          "min_dist_A": 3.48,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "p65_31VD": {
+          "min_dist_A": 3.9,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "H31_31VE": {
+          "min_dist_A": 2.91,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 1
+        },
+        "H31_31VF": {
+          "min_dist_A": 2.71,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 3
+        },
+        "TAZ_31VG": {
+          "min_dist_A": 2.55,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 1
+        }
+      },
+      "off_target_total_clashes_lt2p5A": 0,
+      "off_target_total_clashes_lt3p0A": 5,
+      "alternative_fits": {
+        "heterocycle": {
+          "cid": 118,
+          "core_rmsd_A": 0.378,
+          "rel_mmff_energy_kcal": 7.29,
+          "d_elec_to_Cys38_SG_A": 2.55,
+          "craf_min_dist_A": 2.61,
+          "prot_min_dist_A": 2.41,
+          "clashes_1433_lt2p5A": 1,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 1,
+          "craf_contacts_4p5A": 41,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 2.65,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 5
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.75,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 2.4,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 2
+            },
+            "H31_31VE": {
+              "min_dist_A": 1.84,
+              "clashes_lt2p5A": 2,
+              "clashes_lt3p0A": 5
+            },
+            "H31_31VF": {
+              "min_dist_A": 2.38,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 2
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 1.95,
+              "clashes_lt2p5A": 2,
+              "clashes_lt3p0A": 5
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 6,
+          "off_target_total_clashes_lt3p0A": 19
+        },
+        "arylsulfonyl": {
+          "cid": 85,
+          "core_rmsd_A": 0.112,
+          "rel_mmff_energy_kcal": 0.0,
+          "d_elec_to_Cys38_SG_A": 2.75,
+          "craf_min_dist_A": 2.86,
+          "prot_min_dist_A": 2.75,
+          "clashes_1433_lt2p5A": 0,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 0,
+          "craf_contacts_4p5A": 38,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 3.15,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.58,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 3.53,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.82,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 1
+            },
+            "H31_31VF": {
+              "min_dist_A": 3.15,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.89,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 0,
+          "off_target_total_clashes_lt3p0A": 3
+        },
+        "ring_scaffold": {
+          "cid": 32,
+          "core_rmsd_A": 0.397,
+          "rel_mmff_energy_kcal": 7.19,
+          "d_elec_to_Cys38_SG_A": 3.05,
+          "craf_min_dist_A": 3.18,
+          "prot_min_dist_A": 2.62,
+          "clashes_1433_lt2p5A": 0,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 0,
+          "craf_contacts_4p5A": 42,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 3.2,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.62,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 3.56,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.86,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 1
+            },
+            "H31_31VF": {
+              "min_dist_A": 2.98,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 1
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.88,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 0,
+          "off_target_total_clashes_lt3p0A": 4
+        }
+      },
+      "stereo_verified": [
+        "no stereogenic element"
+      ],
+      "canonical_roundtrip": true
+    },
+    "CRAF-GLUE-A4": {
+      "cid": 124,
+      "core_rmsd_A": 1.166,
+      "rel_mmff_energy_kcal": 6.05,
+      "d_elec_to_Cys38_SG_A": 4.03,
+      "craf_min_dist_A": 3.04,
+      "prot_min_dist_A": 2.6,
+      "clashes_1433_lt2p5A": 0,
+      "clashes_CRAF_lt2p5A": 0,
+      "total_positive_clashes_lt2p5A": 0,
+      "craf_contacts_4p5A": 70,
+      "rigid_refit": {
+        "feasible": true,
+        "center_displacement_A": 0.0,
+        "angle_deg": 0.0,
+        "six_parameters_A_rad": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_clashes_lt2p5A": 0,
+        "core_rmsd_A": 1.166,
+        "electrophile_sulfur_A": 4.03,
+        "off_target_clashes": {
+          "ARHG2_31UZ": 0,
+          "KC1A_31VC": 0,
+          "p65_31VD": 0,
+          "H31_31VE": 0,
+          "H31_31VF": 0,
+          "TAZ_31VG": 0
+        }
+      },
+      "off_targets": {
+        "ARHG2_31UZ": {
+          "min_dist_A": 3.23,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "KC1A_31VC": {
+          "min_dist_A": 3.47,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "p65_31VD": {
+          "min_dist_A": 3.91,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "H31_31VE": {
+          "min_dist_A": 2.9,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 1
+        },
+        "H31_31VF": {
+          "min_dist_A": 2.62,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 3
+        },
+        "TAZ_31VG": {
+          "min_dist_A": 2.54,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 1
+        }
+      },
+      "off_target_total_clashes_lt2p5A": 0,
+      "off_target_total_clashes_lt3p0A": 5,
+      "alternative_fits": {
+        "heterocycle": {
+          "cid": 62,
+          "core_rmsd_A": 0.387,
+          "rel_mmff_energy_kcal": 6.44,
+          "d_elec_to_Cys38_SG_A": 2.63,
+          "craf_min_dist_A": 2.93,
+          "prot_min_dist_A": 2.02,
+          "clashes_1433_lt2p5A": 3,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 3,
+          "craf_contacts_4p5A": 30,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 2.84,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.87,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 3.02,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.61,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            },
+            "H31_31VF": {
+              "min_dist_A": 3.13,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.66,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 0,
+          "off_target_total_clashes_lt3p0A": 6
+        },
+        "arylsulfonyl": {
+          "cid": 62,
+          "core_rmsd_A": 1.12,
+          "rel_mmff_energy_kcal": 6.44,
+          "d_elec_to_Cys38_SG_A": 2.84,
+          "craf_min_dist_A": 3.27,
+          "prot_min_dist_A": 2.54,
+          "clashes_1433_lt2p5A": 0,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 0,
+          "craf_contacts_4p5A": 32,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 3.15,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.56,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 3.64,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.91,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 1
+            },
+            "H31_31VF": {
+              "min_dist_A": 3.09,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.84,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 0,
+          "off_target_total_clashes_lt3p0A": 3
+        },
+        "ring_scaffold": {
+          "cid": 157,
+          "core_rmsd_A": 0.422,
+          "rel_mmff_energy_kcal": 9.05,
+          "d_elec_to_Cys38_SG_A": 3.86,
+          "craf_min_dist_A": 2.63,
+          "prot_min_dist_A": 2.64,
+          "clashes_1433_lt2p5A": 0,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 0,
+          "craf_contacts_4p5A": 61,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 3.21,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.61,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 3.59,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.89,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 1
+            },
+            "H31_31VF": {
+              "min_dist_A": 2.86,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 1
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.85,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 0,
+          "off_target_total_clashes_lt3p0A": 4
+        }
+      },
+      "stereo_verified": [
+        "E"
+      ],
+      "canonical_roundtrip": true
+    },
+    "CRAF-GLUE-B1": {
+      "cid": 52,
+      "core_rmsd_A": 1.183,
+      "rel_mmff_energy_kcal": 0.27,
+      "d_elec_to_Cys38_SG_A": 5.09,
+      "craf_min_dist_A": 3.62,
+      "prot_min_dist_A": 2.57,
+      "clashes_1433_lt2p5A": 0,
+      "clashes_CRAF_lt2p5A": 0,
+      "total_positive_clashes_lt2p5A": 0,
+      "craf_contacts_4p5A": 19,
+      "rigid_refit": {
+        "feasible": true,
+        "center_displacement_A": 0.0,
+        "angle_deg": 0.0,
+        "six_parameters_A_rad": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "positive_clashes_lt2p5A": 0,
+        "core_rmsd_A": 1.183,
+        "electrophile_sulfur_A": 5.09,
+        "off_target_clashes": {
+          "ARHG2_31UZ": 1,
+          "KC1A_31VC": 0,
+          "p65_31VD": 0,
+          "H31_31VE": 1,
+          "H31_31VF": 0,
+          "TAZ_31VG": 1
+        }
+      },
+      "off_targets": {
+        "ARHG2_31UZ": {
+          "min_dist_A": 2.4,
+          "clashes_lt2p5A": 1,
+          "clashes_lt3p0A": 6
+        },
+        "KC1A_31VC": {
+          "min_dist_A": 3.59,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "p65_31VD": {
+          "min_dist_A": 2.86,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 2
+        },
+        "H31_31VE": {
+          "min_dist_A": 2.29,
+          "clashes_lt2p5A": 1,
+          "clashes_lt3p0A": 4
+        },
+        "H31_31VF": {
+          "min_dist_A": 3.13,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "TAZ_31VG": {
+          "min_dist_A": 2.31,
+          "clashes_lt2p5A": 1,
+          "clashes_lt3p0A": 5
+        }
+      },
+      "off_target_total_clashes_lt2p5A": 3,
+      "off_target_total_clashes_lt3p0A": 17,
+      "alternative_fits": {
+        "heterocycle": {
+          "cid": 52,
+          "core_rmsd_A": 0.059,
+          "rel_mmff_energy_kcal": 0.27,
+          "d_elec_to_Cys38_SG_A": 4.75,
+          "craf_min_dist_A": 3.58,
+          "prot_min_dist_A": 2.69,
+          "clashes_1433_lt2p5A": 0,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 0,
+          "craf_contacts_4p5A": 21,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 2.17,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 6
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.37,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 2.6,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.47,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 4
+            },
+            "H31_31VF": {
+              "min_dist_A": 3.18,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.48,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 6
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 3,
+          "off_target_total_clashes_lt3p0A": 18
+        },
+        "arylsulfonyl": {
+          "cid": 130,
+          "core_rmsd_A": 1.123,
+          "rel_mmff_energy_kcal": 6.26,
+          "d_elec_to_Cys38_SG_A": 2.91,
+          "craf_min_dist_A": 3.24,
+          "prot_min_dist_A": 2.37,
+          "clashes_1433_lt2p5A": 1,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 1,
+          "craf_contacts_4p5A": 23,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 2.67,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.86,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 2.83,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 1
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.54,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 3
+            },
+            "H31_31VF": {
+              "min_dist_A": 3.06,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.58,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 0,
+          "off_target_total_clashes_lt3p0A": 8
+        },
+        "ring_scaffold": {
+          "cid": 52,
+          "core_rmsd_A": 1.131,
+          "rel_mmff_energy_kcal": 0.27,
+          "d_elec_to_Cys38_SG_A": 4.72,
+          "craf_min_dist_A": 3.36,
+          "prot_min_dist_A": 2.64,
+          "clashes_1433_lt2p5A": 0,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 0,
+          "craf_contacts_4p5A": 23,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 2.29,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 6
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.48,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 2.56,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.44,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 4
+            },
+            "H31_31VF": {
+              "min_dist_A": 3.05,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.45,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 6
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 3,
+          "off_target_total_clashes_lt3p0A": 18
+        }
+      },
+      "stereo_verified": [
+        "no stereogenic element"
+      ],
+      "canonical_roundtrip": true
+    },
+    "CRAF-GLUE-B2": {
+      "cid": 104,
+      "core_rmsd_A": 1.184,
+      "rel_mmff_energy_kcal": 0.27,
+      "d_elec_to_Cys38_SG_A": 5.1,
+      "craf_min_dist_A": 3.07,
+      "prot_min_dist_A": 1.97,
+      "clashes_1433_lt2p5A": 1,
+      "clashes_CRAF_lt2p5A": 0,
+      "total_positive_clashes_lt2p5A": 1,
+      "craf_contacts_4p5A": 27,
+      "rigid_refit": {
+        "feasible": true,
+        "center_displacement_A": 0.168,
+        "angle_deg": 3.74,
+        "six_parameters_A_rad": [
+          -0.09808449551093605,
+          0.12742794675544553,
+          -0.04829974042166809,
+          -0.013393470879490471,
+          0.011701483453066576,
+          0.06271891196563034
+        ],
+        "positive_clashes_lt2p5A": 0,
+        "core_rmsd_A": 1.205,
+        "electrophile_sulfur_A": 5.14,
+        "off_target_clashes": {
+          "ARHG2_31UZ": 1,
+          "KC1A_31VC": 0,
+          "p65_31VD": 0,
+          "H31_31VE": 2,
+          "H31_31VF": 0,
+          "TAZ_31VG": 2
+        }
+      },
+      "off_targets": {
+        "ARHG2_31UZ": {
+          "min_dist_A": 2.39,
+          "clashes_lt2p5A": 1,
+          "clashes_lt3p0A": 6
+        },
+        "KC1A_31VC": {
+          "min_dist_A": 3.58,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "p65_31VD": {
+          "min_dist_A": 2.86,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 2
+        },
+        "H31_31VE": {
+          "min_dist_A": 2.29,
+          "clashes_lt2p5A": 1,
+          "clashes_lt3p0A": 4
+        },
+        "H31_31VF": {
+          "min_dist_A": 3.13,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "TAZ_31VG": {
+          "min_dist_A": 2.31,
+          "clashes_lt2p5A": 1,
+          "clashes_lt3p0A": 5
+        }
+      },
+      "off_target_total_clashes_lt2p5A": 3,
+      "off_target_total_clashes_lt3p0A": 17,
+      "alternative_fits": {
+        "heterocycle": {
+          "cid": 135,
+          "core_rmsd_A": 0.06,
+          "rel_mmff_energy_kcal": 0.27,
+          "d_elec_to_Cys38_SG_A": 4.77,
+          "craf_min_dist_A": 3.35,
+          "prot_min_dist_A": 2.11,
+          "clashes_1433_lt2p5A": 1,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 1,
+          "craf_contacts_4p5A": 31,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 2.17,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 7
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.36,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 2.6,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.47,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 5
+            },
+            "H31_31VF": {
+              "min_dist_A": 3.18,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.48,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 8
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 3,
+          "off_target_total_clashes_lt3p0A": 22
+        },
+        "arylsulfonyl": {
+          "cid": 161,
+          "core_rmsd_A": 1.123,
+          "rel_mmff_energy_kcal": 6.28,
+          "d_elec_to_Cys38_SG_A": 2.9,
+          "craf_min_dist_A": 2.65,
+          "prot_min_dist_A": 2.36,
+          "clashes_1433_lt2p5A": 1,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 1,
+          "craf_contacts_4p5A": 33,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 2.67,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 3
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.48,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 2.83,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 1
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.54,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 3
+            },
+            "H31_31VF": {
+              "min_dist_A": 3.07,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.58,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 4
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 0,
+          "off_target_total_clashes_lt3p0A": 11
+        },
+        "ring_scaffold": {
+          "cid": 104,
+          "core_rmsd_A": 1.131,
+          "rel_mmff_energy_kcal": 0.27,
+          "d_elec_to_Cys38_SG_A": 4.74,
+          "craf_min_dist_A": 3.03,
+          "prot_min_dist_A": 2.4,
+          "clashes_1433_lt2p5A": 1,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 1,
+          "craf_contacts_4p5A": 31,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 2.29,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 7
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.48,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 2.56,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.45,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 5
+            },
+            "H31_31VF": {
+              "min_dist_A": 3.05,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.45,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 8
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 3,
+          "off_target_total_clashes_lt3p0A": 22
+        }
+      },
+      "stereo_verified": [
+        "no stereogenic element"
+      ],
+      "canonical_roundtrip": true
+    },
+    "CRAF-GLUE-B3": {
+      "cid": 152,
+      "core_rmsd_A": 0.192,
+      "rel_mmff_energy_kcal": 0.63,
+      "d_elec_to_Cys38_SG_A": 1.53,
+      "craf_min_dist_A": 3.29,
+      "prot_min_dist_A": 1.53,
+      "clashes_1433_lt2p5A": 3,
+      "clashes_CRAF_lt2p5A": 0,
+      "total_positive_clashes_lt2p5A": 3,
+      "craf_contacts_4p5A": 26,
+      "rigid_refit": {
+        "feasible": true,
+        "center_displacement_A": 0.256,
+        "angle_deg": 7.31,
+        "six_parameters_A_rad": [
+          0.1297840157579277,
+          -0.07586419689039672,
+          0.20747883308428813,
+          -0.11480996697217209,
+          -0.04754645968543963,
+          0.028539641990856075
+        ],
+        "positive_clashes_lt2p5A": 0,
+        "core_rmsd_A": 0.427,
+        "electrophile_sulfur_A": 2.5,
+        "off_target_clashes": {
+          "ARHG2_31UZ": 1,
+          "KC1A_31VC": 0,
+          "p65_31VD": 1,
+          "H31_31VE": 3,
+          "H31_31VF": 0,
+          "TAZ_31VG": 2
+        }
+      },
+      "off_targets": {
+        "ARHG2_31UZ": {
+          "min_dist_A": 2.33,
+          "clashes_lt2p5A": 1,
+          "clashes_lt3p0A": 6
+        },
+        "KC1A_31VC": {
+          "min_dist_A": 3.52,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "p65_31VD": {
+          "min_dist_A": 2.55,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 2
+        },
+        "H31_31VE": {
+          "min_dist_A": 2.43,
+          "clashes_lt2p5A": 2,
+          "clashes_lt3p0A": 4
+        },
+        "H31_31VF": {
+          "min_dist_A": 2.97,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 1
+        },
+        "TAZ_31VG": {
+          "min_dist_A": 2.45,
+          "clashes_lt2p5A": 2,
+          "clashes_lt3p0A": 5
+        }
+      },
+      "off_target_total_clashes_lt2p5A": 5,
+      "off_target_total_clashes_lt3p0A": 18,
+      "alternative_fits": {
+        "heterocycle": {
+          "cid": 35,
+          "core_rmsd_A": 0.676,
+          "rel_mmff_energy_kcal": 5.54,
+          "d_elec_to_Cys38_SG_A": 2.71,
+          "craf_min_dist_A": 3.4,
+          "prot_min_dist_A": 2.04,
+          "clashes_1433_lt2p5A": 3,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 3,
+          "craf_contacts_4p5A": 18,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 2.44,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 1
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.59,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 3.53,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.49,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 2
+            },
+            "H31_31VF": {
+              "min_dist_A": 3.29,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.55,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 2,
+          "off_target_total_clashes_lt3p0A": 5
+        },
+        "arylsulfonyl": {
+          "cid": 145,
+          "core_rmsd_A": 1.121,
+          "rel_mmff_energy_kcal": 5.84,
+          "d_elec_to_Cys38_SG_A": 3.33,
+          "craf_min_dist_A": 3.11,
+          "prot_min_dist_A": 2.11,
+          "clashes_1433_lt2p5A": 3,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 3,
+          "craf_contacts_4p5A": 40,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 2.67,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.86,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 2.83,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 1
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.51,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            },
+            "H31_31VF": {
+              "min_dist_A": 3.04,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.56,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 0,
+          "off_target_total_clashes_lt3p0A": 7
+        },
+        "ring_scaffold": {
+          "cid": 101,
+          "core_rmsd_A": 1.22,
+          "rel_mmff_energy_kcal": 0.86,
+          "d_elec_to_Cys38_SG_A": 2.57,
+          "craf_min_dist_A": 2.75,
+          "prot_min_dist_A": 2.16,
+          "clashes_1433_lt2p5A": 3,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 3,
+          "craf_contacts_4p5A": 36,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 2.92,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.76,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 3.61,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "H31_31VE": {
+              "min_dist_A": 3.01,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "H31_31VF": {
+              "min_dist_A": 3.33,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 3.07,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 0,
+          "off_target_total_clashes_lt3p0A": 2
+        }
+      },
+      "stereo_verified": [
+        "no stereogenic element"
+      ],
+      "canonical_roundtrip": true
+    },
+    "CRAF-GLUE-B4": {
+      "cid": 182,
+      "core_rmsd_A": 0.223,
+      "rel_mmff_energy_kcal": 4.11,
+      "d_elec_to_Cys38_SG_A": 2.55,
+      "craf_min_dist_A": 3.28,
+      "prot_min_dist_A": 1.84,
+      "clashes_1433_lt2p5A": 2,
+      "clashes_CRAF_lt2p5A": 0,
+      "total_positive_clashes_lt2p5A": 2,
+      "craf_contacts_4p5A": 30,
+      "rigid_refit": {
+        "feasible": true,
+        "center_displacement_A": 0.185,
+        "angle_deg": 7.25,
+        "six_parameters_A_rad": [
+          0.018992069967013976,
+          0.0021872018527560803,
+          0.18438743019976297,
+          -0.057397036202255246,
+          0.05383433424126197,
+          0.09905184144196351
+        ],
+        "positive_clashes_lt2p5A": 0,
+        "core_rmsd_A": 0.486,
+        "electrophile_sulfur_A": 3.15,
+        "off_target_clashes": {
+          "ARHG2_31UZ": 1,
+          "KC1A_31VC": 0,
+          "p65_31VD": 1,
+          "H31_31VE": 2,
+          "H31_31VF": 0,
+          "TAZ_31VG": 2
+        }
+      },
+      "off_targets": {
+        "ARHG2_31UZ": {
+          "min_dist_A": 2.32,
+          "clashes_lt2p5A": 1,
+          "clashes_lt3p0A": 6
+        },
+        "KC1A_31VC": {
+          "min_dist_A": 3.51,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 0
+        },
+        "p65_31VD": {
+          "min_dist_A": 2.54,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 2
+        },
+        "H31_31VE": {
+          "min_dist_A": 2.44,
+          "clashes_lt2p5A": 2,
+          "clashes_lt3p0A": 4
+        },
+        "H31_31VF": {
+          "min_dist_A": 2.96,
+          "clashes_lt2p5A": 0,
+          "clashes_lt3p0A": 1
+        },
+        "TAZ_31VG": {
+          "min_dist_A": 2.47,
+          "clashes_lt2p5A": 2,
+          "clashes_lt3p0A": 5
+        }
+      },
+      "off_target_total_clashes_lt2p5A": 5,
+      "off_target_total_clashes_lt3p0A": 18,
+      "alternative_fits": {
+        "heterocycle": {
+          "cid": 107,
+          "core_rmsd_A": 0.672,
+          "rel_mmff_energy_kcal": 9.18,
+          "d_elec_to_Cys38_SG_A": 3.07,
+          "craf_min_dist_A": 2.74,
+          "prot_min_dist_A": 2.11,
+          "clashes_1433_lt2p5A": 3,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 3,
+          "craf_contacts_4p5A": 17,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 2.47,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 1
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.62,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 3.55,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.48,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 2
+            },
+            "H31_31VF": {
+              "min_dist_A": 3.29,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.55,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 2,
+          "off_target_total_clashes_lt3p0A": 5
+        },
+        "arylsulfonyl": {
+          "cid": 118,
+          "core_rmsd_A": 1.121,
+          "rel_mmff_energy_kcal": 7.01,
+          "d_elec_to_Cys38_SG_A": 3.68,
+          "craf_min_dist_A": 2.86,
+          "prot_min_dist_A": 2.11,
+          "clashes_1433_lt2p5A": 3,
+          "clashes_CRAF_lt2p5A": 0,
+          "total_positive_clashes_lt2p5A": 3,
+          "craf_contacts_4p5A": 47,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 2.67,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 3.86,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "p65_31VD": {
+              "min_dist_A": 2.83,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 1
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.51,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            },
+            "H31_31VF": {
+              "min_dist_A": 3.04,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 2.56,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 0,
+          "off_target_total_clashes_lt3p0A": 7
+        },
+        "ring_scaffold": {
+          "cid": 133,
+          "core_rmsd_A": 1.209,
+          "rel_mmff_energy_kcal": 4.16,
+          "d_elec_to_Cys38_SG_A": 3.27,
+          "craf_min_dist_A": 1.57,
+          "prot_min_dist_A": 2.23,
+          "clashes_1433_lt2p5A": 1,
+          "clashes_CRAF_lt2p5A": 1,
+          "total_positive_clashes_lt2p5A": 2,
+          "craf_contacts_4p5A": 48,
+          "off_targets": {
+            "ARHG2_31UZ": {
+              "min_dist_A": 2.91,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 2
+            },
+            "KC1A_31VC": {
+              "min_dist_A": 2.5,
+              "clashes_lt2p5A": 1,
+              "clashes_lt3p0A": 2
+            },
+            "p65_31VD": {
+              "min_dist_A": 3.62,
+              "clashes_lt2p5A": 0,
+              "clashes_lt3p0A": 0
+            },
+            "H31_31VE": {
+              "min_dist_A": 2.07,
+              "clashes_lt2p5A": 2,
+              "clashes_lt3p0A": 2
+            },
+            "H31_31VF": {
+              "min_dist_A": 1.98,
+              "clashes_lt2p5A": 3,
+              "clashes_lt3p0A": 4
+            },
+            "TAZ_31VG": {
+              "min_dist_A": 1.88,
+              "clashes_lt2p5A": 2,
+              "clashes_lt3p0A": 2
+            }
+          },
+          "off_target_total_clashes_lt2p5A": 8,
+          "off_target_total_clashes_lt3p0A": 12
+        }
+      },
+      "stereo_verified": [
+        "E"
+      ],
+      "canonical_roundtrip": true
+    }
+  }
+}

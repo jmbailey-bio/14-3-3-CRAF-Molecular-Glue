@@ -1,0 +1,8 @@
+generic_name,brand_name,effective_date,has_boxed_warning,warn_new_primary_malignancy,warn_cutaneous_scc,warn_keratoacanthoma,warn_cardiomyopathy_lvef,warn_ocular_retinopathy,warn_pyrexia,warn_photosensitivity,warn_hepatotoxicity,warnings_char_len
+VEMURAFENIB,ZELBORAF,20260828,False,True,True,True,False,True,False,True,True,10475
+DABRAFENIB,Tafinlar,20260520,False,True,True,True,True,True,True,False,False,13766
+ENCORAFENIB,BRAFTOVI,20260226,False,True,True,True,True,True,False,False,True,12868
+TOVORAFENIB,OJEMDA,20250902,False,False,False,False,False,False,False,True,True,6785
+TRAMETINIB,Mekinist,20260507,False,True,True,True,True,True,True,False,False,14897
+COBIMETINIB,Cotellic,20260729,False,True,True,True,True,True,False,True,True,13177
+BINIMETINIB,MEKTOVI,20250320,False,True,True,False,True,True,False,False,True,11163

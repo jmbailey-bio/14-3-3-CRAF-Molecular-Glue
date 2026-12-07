@@ -1,0 +1,67 @@
+{
+  "audit_date_utc": "2026-12-07T07:01:47Z",
+  "global_faers_total": 21054159,
+  "melanoma_stratum_total": 59692,
+  "melanoma_query": "(patient.drug.drugindication:\"MELANOMA\" OR patient.drug.drugindication:\"MALIGNANT MELANOMA\" OR patient.drug.drugindication:\"METASTATIC MALIGNANT MELANOMA\")",
+  "endpoints_exact_meddra": {
+    "Cutaneous_SCC_Keratoacanthoma": [
+      "Squamous cell carcinoma of skin",
+      "Keratoacanthoma",
+      "Squamous cell carcinoma",
+      "Skin papilloma",
+      "Actinic keratosis"
+    ],
+    "cSCC_KA_Malignant_Strict": [
+      "Squamous cell carcinoma of skin",
+      "Keratoacanthoma",
+      "Squamous cell carcinoma"
+    ],
+    "Pyrexia_Febrile_Syndrome": [
+      "Pyrexia",
+      "Chills"
+    ],
+    "Photosensitivity_Severe_Cutaneous": [
+      "Photosensitivity reaction",
+      "Sunburn",
+      "Stevens-Johnson syndrome",
+      "Toxic epidermal necrolysis"
+    ],
+    "Cardiomyopathy_LVEF_QT_Prolongation": [
+      "Ejection fraction decreased",
+      "Cardiomyopathy",
+      "Cardiac failure",
+      "Electrocardiogram QT prolonged"
+    ],
+    "Ocular_Retinopathy_Uveitis": [
+      "Uveitis",
+      "Chorioretinopathy",
+      "Retinal detachment",
+      "Retinal vein occlusion"
+    ],
+    "Hepatotoxicity_Transaminitis": [
+      "Alanine aminotransferase increased",
+      "Aspartate aminotransferase increased",
+      "Hepatotoxicity",
+      "Drug-induced liver injury"
+    ]
+  },
+  "drug_global_totals": {
+    "VEMURAFENIB": 11990,
+    "DABRAFENIB": 21157,
+    "ENCORAFENIB": 10191,
+    "TRAMETINIB": 24319,
+    "COBIMETINIB": 4436,
+    "BINIMETINIB": 7953,
+    "TOVORAFENIB": 326
+  },
+  "drug_melanoma_totals": {
+    "VEMURAFENIB": 6612,
+    "DABRAFENIB": 10542,
+    "ENCORAFENIB": 4025,
+    "TRAMETINIB": 10325,
+    "COBIMETINIB": 2524,
+    "BINIMETINIB": 4076,
+    "TOVORAFENIB": 4
+  },
+  "tovorafenib_transparency_note": "Tovorafenib (FDA-approved April 2024 for pediatric BRAF-altered low-grade glioma) has 326 global FAERS reports and only 4 Melanoma reports; therefore Tovorafenib is analyzed in the Global FAERS stratum rather than Melanoma-stratified cohorts."
+}

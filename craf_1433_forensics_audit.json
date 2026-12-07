@@ -1,0 +1,772 @@
+{
+  "n_structures": 19,
+  "probe_radius_A": 1.4,
+  "default_fibonacci_points": 160,
+  "bondi_radii": {
+    "H": 1.2,
+    "C": 1.7,
+    "N": 1.55,
+    "O": 1.52,
+    "F": 1.47,
+    "P": 1.8,
+    "S": 1.8,
+    "CL": 1.75,
+    "BR": 1.85,
+    "I": 1.98,
+    "B": 1.92,
+    "SE": 1.9
+  },
+  "convergence_160_vs_960": {
+    "audited_structures": [
+      "31US",
+      "31UT",
+      "31VC"
+    ],
+    "area_metrics_audited": [
+      "sasa_lig_free_A2",
+      "sasa_lig_ternary_A2",
+      "bsa_ternary_A2",
+      "bsa_glue_1433_A2",
+      "bsa_glue_peptide_A2"
+    ],
+    "area_abs_delta_min_A2": 0.34,
+    "area_abs_delta_max_A2": 4.48,
+    "pct_buried_abs_delta_min_pp": 0.04,
+    "pct_buried_abs_delta_max_pp": 0.68,
+    "details": {
+      "31US": {
+        "sasa_lig_free_A2": {
+          "n160": 517.6,
+          "n960": 514.09,
+          "delta_160_minus_960": 3.51,
+          "abs_delta": 3.51
+        },
+        "sasa_lig_ternary_A2": {
+          "n160": 28.11,
+          "n960": 27.72,
+          "delta_160_minus_960": 0.39,
+          "abs_delta": 0.39
+        },
+        "bsa_ternary_A2": {
+          "n160": 489.49,
+          "n960": 486.38,
+          "delta_160_minus_960": 3.11,
+          "abs_delta": 3.11
+        },
+        "bsa_glue_1433_A2": {
+          "n160": 389.95,
+          "n960": 388.4,
+          "delta_160_minus_960": 1.55,
+          "abs_delta": 1.55
+        },
+        "bsa_glue_peptide_A2": {
+          "n160": 164.09,
+          "n960": 161.42,
+          "delta_160_minus_960": 2.67,
+          "abs_delta": 2.67
+        },
+        "pct_lig_buried": {
+          "n160": 94.57,
+          "n960": 94.61,
+          "delta_160_minus_960": -0.04,
+          "abs_delta": 0.04
+        }
+      },
+      "31UT": {
+        "sasa_lig_free_A2": {
+          "n160": 514.11,
+          "n960": 512.28,
+          "delta_160_minus_960": 1.83,
+          "abs_delta": 1.83
+        },
+        "sasa_lig_ternary_A2": {
+          "n160": 22.58,
+          "n960": 21.86,
+          "delta_160_minus_960": 0.72,
+          "abs_delta": 0.72
+        },
+        "bsa_ternary_A2": {
+          "n160": 491.53,
+          "n960": 490.41,
+          "delta_160_minus_960": 1.12,
+          "abs_delta": 1.12
+        },
+        "bsa_glue_1433_A2": {
+          "n160": 381.67,
+          "n960": 381.33,
+          "delta_160_minus_960": 0.34,
+          "abs_delta": 0.34
+        },
+        "bsa_glue_peptide_A2": {
+          "n160": 160.2,
+          "n960": 157.45,
+          "delta_160_minus_960": 2.75,
+          "abs_delta": 2.75
+        },
+        "pct_lig_buried": {
+          "n160": 95.61,
+          "n960": 95.73,
+          "delta_160_minus_960": -0.12,
+          "abs_delta": 0.12
+        }
+      },
+      "31VC": {
+        "sasa_lig_free_A2": {
+          "n160": 518.6,
+          "n960": 514.12,
+          "delta_160_minus_960": 4.48,
+          "abs_delta": 4.48
+        },
+        "sasa_lig_ternary_A2": {
+          "n160": 77.21,
+          "n960": 73.08,
+          "delta_160_minus_960": 4.13,
+          "abs_delta": 4.13
+        },
+        "bsa_ternary_A2": {
+          "n160": 441.38,
+          "n960": 441.04,
+          "delta_160_minus_960": 0.34,
+          "abs_delta": 0.34
+        },
+        "bsa_glue_1433_A2": {
+          "n160": 355.67,
+          "n960": 358.75,
+          "delta_160_minus_960": -3.08,
+          "abs_delta": 3.08
+        },
+        "bsa_glue_peptide_A2": {
+          "n160": 119.42,
+          "n960": 115.32,
+          "delta_160_minus_960": 4.1,
+          "abs_delta": 4.1
+        },
+        "pct_lig_buried": {
+          "n160": 85.11,
+          "n960": 85.79,
+          "delta_160_minus_960": -0.68,
+          "abs_delta": 0.68
+        }
+      }
+    }
+  },
+  "covalent_audit_summary": {
+    "total_covalent_glues": 17,
+    "explicit_struct_conn_covale_n": 14,
+    "missing_struct_conn_covale_pdbs": [
+      "31UV",
+      "31UX",
+      "31VC"
+    ],
+    "all_17_cl_eliminated": true,
+    "records": [
+      {
+        "pdb_id": "31UH",
+        "glue": "WPN",
+        "prot_chain": "A",
+        "lig_heavy_atoms": 21,
+        "cl_eliminated": true,
+        "struct_conn_covale": true,
+        "struct_conn_dist_A": 1.856,
+        "sg_c2_dist_A": 1.856
+      },
+      {
+        "pdb_id": "31UI",
+        "glue": "WQN",
+        "prot_chain": "A",
+        "lig_heavy_atoms": 22,
+        "cl_eliminated": true,
+        "struct_conn_covale": true,
+        "struct_conn_dist_A": 1.841,
+        "sg_c2_dist_A": 1.841
+      },
+      {
+        "pdb_id": "31UN",
+        "glue": "WPN",
+        "prot_chain": "A",
+        "lig_heavy_atoms": 21,
+        "cl_eliminated": true,
+        "struct_conn_covale": true,
+        "struct_conn_dist_A": 1.83,
+        "sg_c2_dist_A": 1.83
+      },
+      {
+        "pdb_id": "31UO",
+        "glue": "WQN",
+        "prot_chain": "A",
+        "lig_heavy_atoms": 22,
+        "cl_eliminated": true,
+        "struct_conn_covale": true,
+        "struct_conn_dist_A": 1.814,
+        "sg_c2_dist_A": 1.814
+      },
+      {
+        "pdb_id": "31UL",
+        "glue": "WPN",
+        "prot_chain": "A",
+        "lig_heavy_atoms": 21,
+        "cl_eliminated": true,
+        "struct_conn_covale": true,
+        "struct_conn_dist_A": 1.862,
+        "sg_c2_dist_A": 1.862
+      },
+      {
+        "pdb_id": "31UQ",
+        "glue": "WPN",
+        "prot_chain": "K",
+        "lig_heavy_atoms": 21,
+        "cl_eliminated": true,
+        "struct_conn_covale": true,
+        "struct_conn_dist_A": 1.82,
+        "sg_c2_dist_A": 1.82
+      },
+      {
+        "pdb_id": "31UR",
+        "glue": "WQN",
+        "prot_chain": "A",
+        "lig_heavy_atoms": 22,
+        "cl_eliminated": true,
+        "struct_conn_covale": true,
+        "struct_conn_dist_A": 1.815,
+        "sg_c2_dist_A": 1.815
+      },
+      {
+        "pdb_id": "31US",
+        "glue": "WPN",
+        "prot_chain": "A",
+        "lig_heavy_atoms": 21,
+        "cl_eliminated": true,
+        "struct_conn_covale": true,
+        "struct_conn_dist_A": 1.846,
+        "sg_c2_dist_A": 1.846
+      },
+      {
+        "pdb_id": "31UT",
+        "glue": "WQN",
+        "prot_chain": "A",
+        "lig_heavy_atoms": 22,
+        "cl_eliminated": true,
+        "struct_conn_covale": true,
+        "struct_conn_dist_A": 1.902,
+        "sg_c2_dist_A": 1.902
+      },
+      {
+        "pdb_id": "31UV",
+        "glue": "WPN",
+        "prot_chain": "A",
+        "lig_heavy_atoms": 21,
+        "cl_eliminated": true,
+        "struct_conn_covale": false,
+        "struct_conn_dist_A": null,
+        "sg_c2_dist_A": 2.324
+      },
+      {
+        "pdb_id": "31UX",
+        "glue": "WPN",
+        "prot_chain": "A",
+        "lig_heavy_atoms": 21,
+        "cl_eliminated": true,
+        "struct_conn_covale": false,
+        "struct_conn_dist_A": null,
+        "sg_c2_dist_A": 2.382
+      },
+      {
+        "pdb_id": "31UZ",
+        "glue": "WPN",
+        "prot_chain": "A",
+        "lig_heavy_atoms": 21,
+        "cl_eliminated": true,
+        "struct_conn_covale": true,
+        "struct_conn_dist_A": 1.794,
+        "sg_c2_dist_A": 1.794
+      },
+      {
+        "pdb_id": "31VC",
+        "glue": "WPN",
+        "prot_chain": "A",
+        "lig_heavy_atoms": 21,
+        "cl_eliminated": true,
+        "struct_conn_covale": false,
+        "struct_conn_dist_A": null,
+        "sg_c2_dist_A": 2.637
+      },
+      {
+        "pdb_id": "31VD",
+        "glue": "WPN",
+        "prot_chain": "A",
+        "lig_heavy_atoms": 21,
+        "cl_eliminated": true,
+        "struct_conn_covale": true,
+        "struct_conn_dist_A": 1.879,
+        "sg_c2_dist_A": 1.879
+      },
+      {
+        "pdb_id": "31VE",
+        "glue": "WPN",
+        "prot_chain": "A",
+        "lig_heavy_atoms": 21,
+        "cl_eliminated": true,
+        "struct_conn_covale": true,
+        "struct_conn_dist_A": 1.834,
+        "sg_c2_dist_A": 1.834
+      },
+      {
+        "pdb_id": "31VF",
+        "glue": "WQN",
+        "prot_chain": "A",
+        "lig_heavy_atoms": 22,
+        "cl_eliminated": true,
+        "struct_conn_covale": true,
+        "struct_conn_dist_A": 1.881,
+        "sg_c2_dist_A": 1.881
+      },
+      {
+        "pdb_id": "31VG",
+        "glue": "WQN",
+        "prot_chain": "A",
+        "lig_heavy_atoms": 22,
+        "cl_eliminated": true,
+        "struct_conn_covale": true,
+        "struct_conn_dist_A": 1.823,
+        "sg_c2_dist_A": 1.823
+      },
+      {
+        "pdb_id": "4IHL",
+        "glue": "1F5",
+        "prot_chain": "A",
+        "lig_heavy_atoms": 44,
+        "cl_eliminated": null,
+        "struct_conn_covale": false,
+        "struct_conn_dist_A": null,
+        "sg_c2_dist_A": null
+      },
+      {
+        "pdb_id": "3IQJ",
+        "glue": "NONE",
+        "prot_chain": "A",
+        "lig_heavy_atoms": 0,
+        "cl_eliminated": null,
+        "struct_conn_covale": false,
+        "struct_conn_dist_A": null,
+        "sg_c2_dist_A": null
+      }
+    ]
+  },
+  "atom_matched_mutant_ablations": {
+    "M265A_31US_vs_31UX": {
+      "comparison": "31US (WT 14mer) vs 31UX (M265A 14mer)",
+      "shared_residue_range": [
+        255,
+        267
+      ],
+      "n_shared_residues": 13,
+      "n_shared_atoms": 101,
+      "wt_full": {
+        "bsa_glue_peptide_A2": 164.09,
+        "bsa_glue_pep_marginal_A2": 99.54,
+        "bsa_ternary_A2": 489.49
+      },
+      "mut_full": {
+        "bsa_glue_peptide_A2": 185.09,
+        "bsa_glue_pep_marginal_A2": 101.5,
+        "bsa_ternary_A2": 497.35
+      },
+      "wt_shared_residues_full_sidechains": {
+        "bsa_glue_peptide_A2": 164.09,
+        "bsa_glue_pep_marginal_A2": 99.54,
+        "bsa_ternary_A2": 489.49
+      },
+      "mut_shared_residues_full_sidechains": {
+        "bsa_glue_peptide_A2": 185.09,
+        "bsa_glue_pep_marginal_A2": 101.5,
+        "bsa_ternary_A2": 497.35
+      },
+      "wt_strict_atom_matched": {
+        "bsa_glue_peptide_A2": 141.36,
+        "bsa_glue_pep_marginal_A2": 89.94,
+        "bsa_ternary_A2": 479.89
+      },
+      "mut_strict_atom_matched": {
+        "bsa_glue_peptide_A2": 185.09,
+        "bsa_glue_pep_marginal_A2": 101.5,
+        "bsa_ternary_A2": 497.35
+      }
+    },
+    "T260A_31US_vs_31UV": {
+      "comparison": "31US (WT 14mer) vs 31UV (T260A 14mer)",
+      "shared_residue_range": [
+        255,
+        264
+      ],
+      "n_shared_residues": 10,
+      "n_shared_atoms": 80,
+      "wt_full": {
+        "bsa_glue_peptide_A2": 164.09,
+        "bsa_glue_pep_marginal_A2": 99.54,
+        "bsa_ternary_A2": 489.49
+      },
+      "mut_full": {
+        "bsa_glue_peptide_A2": 111.74,
+        "bsa_glue_pep_marginal_A2": 79.75,
+        "bsa_ternary_A2": 471.73
+      },
+      "wt_shared_residues_full_sidechains": {
+        "bsa_glue_peptide_A2": 102.38,
+        "bsa_glue_pep_marginal_A2": 69.62,
+        "bsa_ternary_A2": 459.57
+      },
+      "mut_shared_residues_full_sidechains": {
+        "bsa_glue_peptide_A2": 111.74,
+        "bsa_glue_pep_marginal_A2": 79.75,
+        "bsa_ternary_A2": 471.73
+      },
+      "wt_strict_atom_matched": {
+        "bsa_glue_peptide_A2": 97.19,
+        "bsa_glue_pep_marginal_A2": 68.95,
+        "bsa_ternary_A2": 458.9
+      },
+      "mut_strict_atom_matched": {
+        "bsa_glue_peptide_A2": 111.74,
+        "bsa_glue_pep_marginal_A2": 79.75,
+        "bsa_ternary_A2": 471.73
+      }
+    }
+  },
+  "ncs_multi_copy_asu_sensitivity": [
+    {
+      "pdb_id": "31UH",
+      "construct": "9mer (+3N)",
+      "primary_chains": "A+P",
+      "alt_chains": "K+S",
+      "primary_pep_max_rel": 3,
+      "alt_pep_max_rel": 3,
+      "primary_bsa_ternary_A2": 427.48,
+      "alt_bsa_ternary_A2": 430.44,
+      "delta_bsa_ternary_A2": 2.96,
+      "primary_bsa_glue_pep_A2": 74.37,
+      "alt_bsa_glue_pep_A2": 88.04,
+      "delta_bsa_glue_pep_A2": 13.67,
+      "alt_contacts_4p5A": 21,
+      "alt_sg_c2_dist_A": 1.868
+    },
+    {
+      "pdb_id": "31UL",
+      "construct": "12mer (+6M)",
+      "primary_chains": "A+P",
+      "alt_chains": "K+R",
+      "primary_pep_max_rel": 6,
+      "alt_pep_max_rel": 6,
+      "primary_bsa_ternary_A2": 491.01,
+      "alt_bsa_ternary_A2": 485.06,
+      "delta_bsa_ternary_A2": -5.95,
+      "primary_bsa_glue_pep_A2": 160.48,
+      "alt_bsa_glue_pep_A2": 168.03,
+      "delta_bsa_glue_pep_A2": 7.55,
+      "alt_contacts_4p5A": 38,
+      "alt_sg_c2_dist_A": 1.911
+    },
+    {
+      "pdb_id": "31UQ",
+      "construct": "13mer (+7V)",
+      "primary_chains": "K+U",
+      "alt_chains": "A+H",
+      "primary_pep_max_rel": 7,
+      "alt_pep_max_rel": 6,
+      "primary_bsa_ternary_A2": 499.21,
+      "alt_bsa_ternary_A2": 493.88,
+      "delta_bsa_ternary_A2": -5.33,
+      "primary_bsa_glue_pep_A2": 161.12,
+      "alt_bsa_glue_pep_A2": 161.11,
+      "delta_bsa_glue_pep_A2": -0.01,
+      "alt_contacts_4p5A": 33,
+      "alt_sg_c2_dist_A": 1.834
+    },
+    {
+      "pdb_id": "31UX",
+      "construct": "14mer M265A (+6A)",
+      "primary_chains": "A+I",
+      "alt_chains": "K+U",
+      "primary_pep_max_rel": 8,
+      "alt_pep_max_rel": 8,
+      "primary_bsa_ternary_A2": 497.35,
+      "alt_bsa_ternary_A2": 493.18,
+      "delta_bsa_ternary_A2": -4.17,
+      "primary_bsa_glue_pep_A2": 185.09,
+      "alt_bsa_glue_pep_A2": 194.08,
+      "delta_bsa_glue_pep_A2": 8.99,
+      "alt_contacts_4p5A": 46,
+      "alt_sg_c2_dist_A": 2.36
+    }
+  ],
+  "cotyleninA_4IHL_pS233_site_control": {
+    "prot_chain": "B",
+    "pep_segment": "230..237 (pS233)",
+    "bsa_ternary_A2": 521.18,
+    "bsa_glue_1433_A2": 427.48,
+    "bsa_glue_peptide_A2": 124.97,
+    "bsa_glue_pep_marginal_A2": 93.71,
+    "pct_lig_buried": 69.99,
+    "glue_pep_contacts_4p5A": 18
+  },
+  "apo_3IQJ_quirk": "In PDB 3IQJ (1.15 A), 14-3-3sigma helix alpha3 residues 34-41 (EELS[CSO]EER) are deposited with auth_seq_id 255-262 (oxidized S-hydroxycysteine CSO at Cys38); C-RAF pS259 peptide is resolved only through +3N (Asn262), with +4V/+5H disordered in the absence of a molecular glue.",
+  "parser_hygiene": {
+    "31UH": {
+      "resolution_A": 1.9,
+      "r_work": 0.193,
+      "r_free": 0.226,
+      "space_group": "P 21 21 21",
+      "zero_occ_dropped": 0,
+      "altloc_codes": [],
+      "altloc_atoms_collapsed": 0,
+      "ins_codes": [],
+      "cys38_sg_altlocs_n": 2
+    },
+    "31UI": {
+      "resolution_A": 1.9,
+      "r_work": 0.2008,
+      "r_free": 0.2322,
+      "space_group": "C 2 2 2",
+      "zero_occ_dropped": 0,
+      "altloc_codes": [],
+      "altloc_atoms_collapsed": 0,
+      "ins_codes": [],
+      "cys38_sg_altlocs_n": 1
+    },
+    "31UN": {
+      "resolution_A": 2.2,
+      "r_work": 0.2517,
+      "r_free": 0.2864,
+      "space_group": "C 2 2 2",
+      "zero_occ_dropped": 0,
+      "altloc_codes": [],
+      "altloc_atoms_collapsed": 0,
+      "ins_codes": [],
+      "cys38_sg_altlocs_n": 1
+    },
+    "31UO": {
+      "resolution_A": 1.5,
+      "r_work": 0.1635,
+      "r_free": 0.1833,
+      "space_group": "C 2 2 21",
+      "zero_occ_dropped": 0,
+      "altloc_codes": [
+        "A",
+        "B"
+      ],
+      "altloc_atoms_collapsed": 29,
+      "ins_codes": [],
+      "cys38_sg_altlocs_n": 1
+    },
+    "31UL": {
+      "resolution_A": 1.5,
+      "r_work": 0.18511,
+      "r_free": 0.20738,
+      "space_group": "P 2 21 21",
+      "zero_occ_dropped": 0,
+      "altloc_codes": [
+        "A",
+        "B"
+      ],
+      "altloc_atoms_collapsed": 40,
+      "ins_codes": [],
+      "cys38_sg_altlocs_n": 2
+    },
+    "31UQ": {
+      "resolution_A": 1.8,
+      "r_work": 0.2001,
+      "r_free": 0.2267,
+      "space_group": "C 1 2 1",
+      "zero_occ_dropped": 0,
+      "altloc_codes": [
+        "A",
+        "B"
+      ],
+      "altloc_atoms_collapsed": 55,
+      "ins_codes": [],
+      "cys38_sg_altlocs_n": 3
+    },
+    "31UR": {
+      "resolution_A": 1.5,
+      "r_work": 0.164,
+      "r_free": 0.1857,
+      "space_group": "C 2 2 21",
+      "zero_occ_dropped": 0,
+      "altloc_codes": [
+        "A",
+        "B"
+      ],
+      "altloc_atoms_collapsed": 20,
+      "ins_codes": [],
+      "cys38_sg_altlocs_n": 1
+    },
+    "31US": {
+      "resolution_A": 1.5,
+      "r_work": 0.1445,
+      "r_free": 0.178,
+      "space_group": "C 2 2 21",
+      "zero_occ_dropped": 0,
+      "altloc_codes": [
+        "A",
+        "B"
+      ],
+      "altloc_atoms_collapsed": 46,
+      "ins_codes": [],
+      "cys38_sg_altlocs_n": 2
+    },
+    "31UT": {
+      "resolution_A": 1.4,
+      "r_work": 0.1524,
+      "r_free": 0.1754,
+      "space_group": "C 2 2 21",
+      "zero_occ_dropped": 0,
+      "altloc_codes": [
+        "A",
+        "B"
+      ],
+      "altloc_atoms_collapsed": 23,
+      "ins_codes": [],
+      "cys38_sg_altlocs_n": 1
+    },
+    "31UV": {
+      "resolution_A": 1.35,
+      "r_work": 0.17134,
+      "r_free": 0.18976,
+      "space_group": "C 2 2 21",
+      "zero_occ_dropped": 0,
+      "altloc_codes": [
+        "A",
+        "B"
+      ],
+      "altloc_atoms_collapsed": 69,
+      "ins_codes": [],
+      "cys38_sg_altlocs_n": 2
+    },
+    "31UX": {
+      "resolution_A": 1.6,
+      "r_work": 0.1907,
+      "r_free": 0.2074,
+      "space_group": "P 2 21 21",
+      "zero_occ_dropped": 0,
+      "altloc_codes": [
+        "A",
+        "B"
+      ],
+      "altloc_atoms_collapsed": 36,
+      "ins_codes": [],
+      "cys38_sg_altlocs_n": 2
+    },
+    "31UZ": {
+      "resolution_A": 1.306,
+      "r_work": 0.1304,
+      "r_free": 0.1572,
+      "space_group": "C 2 2 21",
+      "zero_occ_dropped": 0,
+      "altloc_codes": [
+        "A",
+        "B"
+      ],
+      "altloc_atoms_collapsed": 142,
+      "ins_codes": [],
+      "cys38_sg_altlocs_n": 2
+    },
+    "31VC": {
+      "resolution_A": 1.116,
+      "r_work": 0.1396,
+      "r_free": 0.1576,
+      "space_group": "C 2 2 21",
+      "zero_occ_dropped": 0,
+      "altloc_codes": [
+        "A",
+        "B"
+      ],
+      "altloc_atoms_collapsed": 152,
+      "ins_codes": [],
+      "cys38_sg_altlocs_n": 2
+    },
+    "31VD": {
+      "resolution_A": 1.212,
+      "r_work": 0.1491,
+      "r_free": 0.1759,
+      "space_group": "C 2 2 21",
+      "zero_occ_dropped": 0,
+      "altloc_codes": [
+        "A",
+        "B"
+      ],
+      "altloc_atoms_collapsed": 153,
+      "ins_codes": [],
+      "cys38_sg_altlocs_n": 2
+    },
+    "31VE": {
+      "resolution_A": 1.35,
+      "r_work": 0.1716,
+      "r_free": 0.1905,
+      "space_group": "C 2 2 21",
+      "zero_occ_dropped": 0,
+      "altloc_codes": [
+        "A",
+        "B"
+      ],
+      "altloc_atoms_collapsed": 76,
+      "ins_codes": [],
+      "cys38_sg_altlocs_n": 2
+    },
+    "31VF": {
+      "resolution_A": 1.35,
+      "r_work": 0.1749,
+      "r_free": 0.19832,
+      "space_group": "C 2 2 21",
+      "zero_occ_dropped": 0,
+      "altloc_codes": [
+        "A",
+        "B"
+      ],
+      "altloc_atoms_collapsed": 59,
+      "ins_codes": [],
+      "cys38_sg_altlocs_n": 1
+    },
+    "31VG": {
+      "resolution_A": 1.4,
+      "r_work": 0.17788,
+      "r_free": 0.19179,
+      "space_group": "C 2 2 21",
+      "zero_occ_dropped": 0,
+      "altloc_codes": [
+        "A",
+        "B"
+      ],
+      "altloc_atoms_collapsed": 52,
+      "ins_codes": [],
+      "cys38_sg_altlocs_n": 1
+    },
+    "4IHL": {
+      "resolution_A": 2.2,
+      "r_work": 0.2002,
+      "r_free": 0.2432,
+      "space_group": "P 21 21 21",
+      "zero_occ_dropped": 1,
+      "altloc_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "altloc_atoms_collapsed": 141,
+      "ins_codes": [],
+      "cys38_sg_altlocs_n": 0
+    },
+    "3IQJ": {
+      "resolution_A": 1.15,
+      "r_work": 0.12725,
+      "r_free": 0.15267,
+      "space_group": "C 2 2 21",
+      "zero_occ_dropped": 0,
+      "altloc_codes": [
+        "A",
+        "B"
+      ],
+      "altloc_atoms_collapsed": 189,
+      "ins_codes": [],
+      "cys38_sg_altlocs_n": 0
+    }
+  }
+}

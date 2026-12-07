@@ -1,0 +1,473 @@
+{
+  "audit_date_utc": "2026-12-07T07:25:17Z",
+  "epistemological_note": "gnomAD germline constraint metrics (pLI, LOEUF, missense Z) quantify evolutionary selection against germline loss-of-function or missense variation in human populations; they DO NOT directly establish clinical therapeutic index or somatic small-molecule safety margins.",
+  "targets": {
+    "RAF1": {
+      "gene_symbol": "RAF1",
+      "ensembl_id": "ENSG00000132155",
+      "approved_name": "Raf-1 proto-oncogene, serine/threonine kinase",
+      "biological_role": "C-RAF proto-oncogene kinase (pS259 14-3-3 client)",
+      "pLI": 0.9988,
+      "LOEUF": 0.4591,
+      "lof_oe": 0.3329,
+      "lof_obs": 27,
+      "lof_exp": 81.1,
+      "mis_z": 3.383,
+      "mis_oe": 0.724,
+      "syn_z": -0.14,
+      "n_associated_diseases": 2840,
+      "top_disease_1": "Noonan syndrome (0.869)",
+      "top_disease_2": "Noonan syndrome with multiple lentigines (0.782)",
+      "sm_tractability": "Approved Drug; Druggable Family; High-Quality Ligand; High-Quality Pocket; Structure with Ligand",
+      "pr_tractability": "Database Ubiquitination; Half-life Data; Small Molecule Binder",
+      "top_associated_diseases": [
+        {
+          "id": "MONDO_0018997",
+          "name": "Noonan syndrome",
+          "score": 0.8691
+        },
+        {
+          "id": "MONDO_0007893",
+          "name": "Noonan syndrome with multiple lentigines",
+          "score": 0.7824
+        },
+        {
+          "id": "MONDO_0012690",
+          "name": "Noonan syndrome 5",
+          "score": 0.7644
+        },
+        {
+          "id": "MONDO_0012691",
+          "name": "LEOPARD syndrome 2",
+          "score": 0.7103
+        },
+        {
+          "id": "MONDO_0005021",
+          "name": "dilated cardiomyopathy",
+          "score": 0.6909
+        },
+        {
+          "id": "MONDO_0021060",
+          "name": "RASopathy",
+          "score": 0.676
+        },
+        {
+          "id": "MONDO_0007256",
+          "name": "hepatocellular carcinoma",
+          "score": 0.6717
+        },
+        {
+          "id": "MONDO_0004992",
+          "name": "cancer",
+          "score": 0.6331
+        }
+      ]
+    },
+    "SFN": {
+      "gene_symbol": "SFN",
+      "ensembl_id": "ENSG00000175793",
+      "approved_name": "stratifin",
+      "biological_role": "14-3-3sigma (stratifin; epithelial Cys38 covalent glue target)",
+      "pLI": 0.9377,
+      "LOEUF": 0.5519,
+      "lof_oe": 0.2625,
+      "lof_obs": 5,
+      "lof_exp": 19.05,
+      "mis_z": 1.01,
+      "mis_oe": 0.8697,
+      "syn_z": 0.55,
+      "n_associated_diseases": 3740,
+      "top_disease_1": "neurodegenerative disease (0.441)",
+      "top_disease_2": "COVID-19 (0.371)",
+      "sm_tractability": "High-Quality Ligand; Med-Quality Pocket; Structure with Ligand",
+      "pr_tractability": "Database Ubiquitination; Small Molecule Binder; UniProt Ubiquitination",
+      "top_associated_diseases": [
+        {
+          "id": "MONDO_0005559",
+          "name": "neurodegenerative disease",
+          "score": 0.4411
+        },
+        {
+          "id": "MONDO_0100096",
+          "name": "COVID-19",
+          "score": 0.3711
+        },
+        {
+          "id": "MONDO_0005091",
+          "name": "severe acute respiratory syndrome",
+          "score": 0.3696
+        },
+        {
+          "id": "MONDO_0007256",
+          "name": "hepatocellular carcinoma",
+          "score": 0.1215
+        },
+        {
+          "id": "MONDO_0005070",
+          "name": "neoplasm",
+          "score": 0.1052
+        },
+        {
+          "id": "MONDO_0007254",
+          "name": "breast cancer",
+          "score": 0.1033
+        },
+        {
+          "id": "MONDO_0005580",
+          "name": "esophageal squamous cell carcinoma",
+          "score": 0.1002
+        },
+        {
+          "id": "MONDO_0004989",
+          "name": "breast carcinoma",
+          "score": 0.0897
+        }
+      ]
+    },
+    "YWHAB": {
+      "gene_symbol": "YWHAB",
+      "ensembl_id": "ENSG00000166913",
+      "approved_name": "tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein beta",
+      "biological_role": "14-3-3beta (ubiquitous paralog; lacks Cys38 -> Asn)",
+      "pLI": 1.0,
+      "LOEUF": 0.221,
+      "lof_oe": 0.0702,
+      "lof_obs": 2,
+      "lof_exp": 28.49,
+      "mis_z": 3.689,
+      "mis_oe": 0.4982,
+      "syn_z": 0.101,
+      "n_associated_diseases": 250,
+      "top_disease_1": "cancer (0.598)",
+      "top_disease_2": "Noonan syndrome (0.559)",
+      "sm_tractability": "Med-Quality Pocket; Structure with Ligand",
+      "pr_tractability": "Database Ubiquitination; Half-life Data; UniProt Ubiquitination",
+      "top_associated_diseases": [
+        {
+          "id": "MONDO_0004992",
+          "name": "cancer",
+          "score": 0.5981
+        },
+        {
+          "id": "MONDO_0018997",
+          "name": "Noonan syndrome",
+          "score": 0.5587
+        },
+        {
+          "id": "MONDO_0005045",
+          "name": "hypertrophic cardiomyopathy",
+          "score": 0.5409
+        },
+        {
+          "id": "MONDO_0009026",
+          "name": "Costello syndrome",
+          "score": 0.5409
+        },
+        {
+          "id": "MONDO_0005559",
+          "name": "neurodegenerative disease",
+          "score": 0.53
+        },
+        {
+          "id": "MONDO_0100096",
+          "name": "COVID-19",
+          "score": 0.3706
+        },
+        {
+          "id": "MONDO_0005091",
+          "name": "severe acute respiratory syndrome",
+          "score": 0.3696
+        },
+        {
+          "id": "MONDO_0005180",
+          "name": "Parkinson disease",
+          "score": 0.2597
+        }
+      ]
+    },
+    "YWHAZ": {
+      "gene_symbol": "YWHAZ",
+      "ensembl_id": "ENSG00000164924",
+      "approved_name": "tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein zeta",
+      "biological_role": "14-3-3zeta (ubiquitous paralog; lacks Cys38 -> Asn)",
+      "pLI": null,
+      "LOEUF": null,
+      "lof_oe": null,
+      "lof_obs": null,
+      "lof_exp": null,
+      "mis_z": 5.201,
+      "mis_oe": 0.2774,
+      "syn_z": 0.975,
+      "n_associated_diseases": 612,
+      "top_disease_1": "Popov-Chang syndrome (0.501)",
+      "top_disease_2": "neurodegenerative disease (0.445)",
+      "sm_tractability": "High-Quality Ligand; Med-Quality Pocket; Structure with Ligand",
+      "pr_tractability": "Database Ubiquitination; Half-life Data; Small Molecule Binder",
+      "top_associated_diseases": [
+        {
+          "id": "MONDO_0979865",
+          "name": "Popov-Chang syndrome",
+          "score": 0.5015
+        },
+        {
+          "id": "MONDO_0005559",
+          "name": "neurodegenerative disease",
+          "score": 0.4448
+        },
+        {
+          "id": "HP_0000924",
+          "name": "Abnormality of the skeletal system",
+          "score": 0.4291
+        },
+        {
+          "id": "EFO_0008579",
+          "name": "risk-taking behaviour",
+          "score": 0.3921
+        },
+        {
+          "id": "EFO_0005670",
+          "name": "smoking initiation",
+          "score": 0.388
+        },
+        {
+          "id": "MONDO_0100096",
+          "name": "COVID-19",
+          "score": 0.3718
+        },
+        {
+          "id": "MONDO_0015802",
+          "name": "autosomal dominant non-syndromic intellectual disability",
+          "score": 0.3696
+        },
+        {
+          "id": "MONDO_0005091",
+          "name": "severe acute respiratory syndrome",
+          "score": 0.3696
+        }
+      ]
+    },
+    "BRAF": {
+      "gene_symbol": "BRAF",
+      "ensembl_id": "ENSG00000157764",
+      "approved_name": "B-Raf proto-oncogene, serine/threonine kinase",
+      "biological_role": "B-RAF kinase (Type I1/2 inhibitor target; heterodimer partner)",
+      "pLI": 1.0,
+      "LOEUF": 0.2323,
+      "lof_oe": 0.153,
+      "lof_obs": 16,
+      "lof_exp": 104.59,
+      "mis_z": 5.52,
+      "mis_oe": 0.5772,
+      "syn_z": 1.02,
+      "n_associated_diseases": 2928,
+      "top_disease_1": "cardiofaciocutaneous syndrome (0.877)",
+      "top_disease_2": "Noonan syndrome (0.838)",
+      "sm_tractability": "Approved Drug; Druggable Family; High-Quality Ligand; High-Quality Pocket; Structure with Ligand",
+      "pr_tractability": "Database Ubiquitination; Half-life Data; Literature; Small Molecule Binder; UniProt Ubiquitination",
+      "top_associated_diseases": [
+        {
+          "id": "MONDO_0015280",
+          "name": "cardiofaciocutaneous syndrome",
+          "score": 0.877
+        },
+        {
+          "id": "MONDO_0018997",
+          "name": "Noonan syndrome",
+          "score": 0.8381
+        },
+        {
+          "id": "MONDO_0005105",
+          "name": "melanoma",
+          "score": 0.8195
+        },
+        {
+          "id": "MONDO_0007265",
+          "name": "cardiofaciocutaneous syndrome 1",
+          "score": 0.7636
+        },
+        {
+          "id": "MONDO_0013379",
+          "name": "Noonan syndrome 7",
+          "score": 0.759
+        },
+        {
+          "id": "MONDO_0013380",
+          "name": "LEOPARD syndrome 3",
+          "score": 0.756
+        },
+        {
+          "id": "MONDO_0007893",
+          "name": "Noonan syndrome with multiple lentigines",
+          "score": 0.7507
+        },
+        {
+          "id": "MONDO_0005575",
+          "name": "colorectal cancer",
+          "score": 0.7489
+        }
+      ]
+    }
+  },
+  "clinvar_panel": [
+    {
+      "accession": "VCV000040599.20",
+      "name": "NM_002880.4(RAF1):c.768G>T (p.Arg256Ser)",
+      "classification": "Likely pathogenic (reviewed by expert panel)",
+      "record_condition": "Noonan syndrome",
+      "record_linked_pmid": "17603483",
+      "paper_title": "Gain-of-function RAF1 mutations cause Noonan and LEOPARD syndromes with hypertrophic cardiomyopathy."
+    },
+    {
+      "accession": "VCV000013957.125",
+      "name": "NM_002880.4(RAF1):c.770C>T (p.Ser257Leu)",
+      "classification": "Pathogenic (reviewed by expert panel)",
+      "record_condition": "Noonan syndrome 5",
+      "record_linked_pmid": "17603483",
+      "paper_title": "Gain-of-function RAF1 mutations cause Noonan and LEOPARD syndromes with hypertrophic cardiomyopathy."
+    },
+    {
+      "accession": "VCV000040600.12",
+      "name": "NM_002880.4(RAF1):c.769T>C (p.Ser257Pro)",
+      "classification": "Likely pathogenic (reviewed by expert panel)",
+      "record_condition": "Noonan syndrome",
+      "record_linked_pmid": "17603483",
+      "paper_title": "Gain-of-function RAF1 mutations cause Noonan and LEOPARD syndromes with hypertrophic cardiomyopathy."
+    },
+    {
+      "accession": "VCV000801936.1",
+      "name": "NM_002880.4(RAF1):c.773C>G (p.Thr258Arg)",
+      "classification": "Likely pathogenic (criteria provided, single submitter)",
+      "record_condition": "LEOPARD syndrome 2",
+      "record_linked_pmid": "20301557",
+      "paper_title": "Noonan Syndrome with Multiple Lentigines."
+    },
+    {
+      "accession": "VCV000040601.30",
+      "name": "NM_002880.4(RAF1):c.775T>A (p.Ser259Thr)",
+      "classification": "Pathogenic (reviewed by expert panel)",
+      "record_condition": "Noonan syndrome",
+      "record_linked_pmid": "17603483",
+      "paper_title": "Gain-of-function RAF1 mutations cause Noonan and LEOPARD syndromes with hypertrophic cardiomyopathy."
+    },
+    {
+      "accession": "VCV000504514.10",
+      "name": "NM_002880.4(RAF1):c.775T>G (p.Ser259Ala)",
+      "classification": "Pathogenic (reviewed by expert panel)",
+      "record_condition": "RASopathy",
+      "record_linked_pmid": "17603483",
+      "paper_title": "Gain-of-function RAF1 mutations cause Noonan and LEOPARD syndromes with hypertrophic cardiomyopathy."
+    },
+    {
+      "accession": "VCV000040603.16",
+      "name": "NM_002880.4(RAF1):c.776C>T (p.Ser259Phe)",
+      "classification": "Pathogenic (criteria provided, multiple submitters, no conflicts)",
+      "record_condition": "RASopathy",
+      "record_linked_pmid": "17603483",
+      "paper_title": "Gain-of-function RAF1 mutations cause Noonan and LEOPARD syndromes with hypertrophic cardiomyopathy."
+    },
+    {
+      "accession": "VCV000426303.11",
+      "name": "NM_002880.4(RAF1):c.778A>C (p.Thr260Pro)",
+      "classification": "Pathogenic (criteria provided, multiple submitters, no conflicts)",
+      "record_condition": "RASopathy",
+      "record_linked_pmid": "17603483",
+      "paper_title": "Gain-of-function RAF1 mutations cause Noonan and LEOPARD syndromes with hypertrophic cardiomyopathy."
+    },
+    {
+      "accession": "VCV000639302.8",
+      "name": "NM_002880.4(RAF1):c.779C>A (p.Thr260Lys)",
+      "classification": "Pathogenic/Likely pathogenic (criteria provided, multiple submitters, no conflicts)",
+      "record_condition": "RASopathy",
+      "record_linked_pmid": "17603483",
+      "paper_title": "Gain-of-function RAF1 mutations cause Noonan and LEOPARD syndromes with hypertrophic cardiomyopathy."
+    },
+    {
+      "accession": "VCV000013958.37",
+      "name": "NM_002880.4(RAF1):c.781C>T (p.Pro261Ser)",
+      "classification": "Pathogenic (reviewed by expert panel)",
+      "record_condition": "Noonan syndrome 5",
+      "record_linked_pmid": "17603483",
+      "paper_title": "Gain-of-function RAF1 mutations cause Noonan and LEOPARD syndromes with hypertrophic cardiomyopathy."
+    },
+    {
+      "accession": "VCV000040605.22",
+      "name": "NM_002880.4(RAF1):c.781C>G (p.Pro261Ala)",
+      "classification": "Pathogenic/Likely pathogenic (criteria provided, multiple submitters, no conflicts)",
+      "record_condition": "Noonan syndrome",
+      "record_linked_pmid": "17603483",
+      "paper_title": "Gain-of-function RAF1 mutations cause Noonan and LEOPARD syndromes with hypertrophic cardiomyopathy."
+    },
+    {
+      "accession": "VCV000120246.18",
+      "name": "NM_002880.4(RAF1):c.782C>T (p.Pro261Leu)",
+      "classification": "Pathogenic/Likely pathogenic (criteria provided, multiple submitters, no conflicts)",
+      "record_condition": "Noonan syndrome 5",
+      "record_linked_pmid": "17603483",
+      "paper_title": "Gain-of-function RAF1 mutations cause Noonan and LEOPARD syndromes with hypertrophic cardiomyopathy."
+    },
+    {
+      "accession": "VCV000040604.21",
+      "name": "NM_002880.4(RAF1):c.781C>A (p.Pro261Thr)",
+      "classification": "Pathogenic/Likely pathogenic (criteria provided, multiple submitters, no conflicts)",
+      "record_condition": "Noonan syndrome",
+      "record_linked_pmid": "17603483",
+      "paper_title": "Gain-of-function RAF1 mutations cause Noonan and LEOPARD syndromes with hypertrophic cardiomyopathy."
+    },
+    {
+      "accession": "VCV001760795.6",
+      "name": "NM_002880.4(RAF1):c.782C>A (p.Pro261His)",
+      "classification": "Pathogenic/Likely pathogenic (criteria provided, multiple submitters, no conflicts)",
+      "record_condition": "RASopathy",
+      "record_linked_pmid": "17603482",
+      "paper_title": "Germline gain-of-function mutations in RAF1 cause Noonan syndrome."
+    },
+    {
+      "accession": "VCV002883997.4",
+      "name": "NM_002880.4(RAF1):c.786T>G (p.Asn262Lys)",
+      "classification": "Pathogenic (criteria provided, multiple submitters, no conflicts)",
+      "record_condition": "RASopathy",
+      "record_linked_pmid": "34411415",
+      "paper_title": "Fetal exome sequencing for isolated increased nuchal translucency: should we be doing it?"
+    },
+    {
+      "accession": "VCV003429947.4",
+      "name": "NM_002880.4(RAF1):c.784A>G (p.Asn262Asp)",
+      "classification": "Likely pathogenic (criteria provided, multiple submitters, no conflicts)",
+      "record_condition": "RASopathy",
+      "record_linked_pmid": "17603483",
+      "paper_title": "Gain-of-function RAF1 mutations cause Noonan and LEOPARD syndromes with hypertrophic cardiomyopathy."
+    },
+    {
+      "accession": "VCV000040607.21",
+      "name": "NM_002880.4(RAF1):c.788T>G (p.Val263Gly)",
+      "classification": "Likely pathogenic (reviewed by expert panel)",
+      "record_condition": "Noonan syndrome",
+      "record_linked_pmid": "17603482",
+      "paper_title": "Germline gain-of-function mutations in RAF1 cause Noonan syndrome."
+    },
+    {
+      "accession": "VCV000040608.22",
+      "name": "NM_002880.4(RAF1):c.788T>C (p.Val263Ala)",
+      "classification": "Pathogenic/Likely pathogenic (criteria provided, multiple submitters, no conflicts)",
+      "record_condition": "RASopathy",
+      "record_linked_pmid": "17603482",
+      "paper_title": "Germline gain-of-function mutations in RAF1 cause Noonan syndrome."
+    },
+    {
+      "accession": "VCV000496189.7",
+      "name": "NM_002880.4(RAF1):c.788T>A (p.Val263Asp)",
+      "classification": "Pathogenic/Likely pathogenic (criteria provided, multiple submitters, no conflicts)",
+      "record_condition": "Noonan syndrome 3",
+      "record_linked_pmid": "17603482",
+      "paper_title": "Germline gain-of-function mutations in RAF1 cause Noonan syndrome."
+    },
+    {
+      "accession": "VCV000013960.32",
+      "name": "NM_002880.4(RAF1):c.1837C>G (p.Leu613Val)",
+      "classification": "Pathogenic (reviewed by expert panel)",
+      "record_condition": "Noonan syndrome 5",
+      "record_linked_pmid": "17603483",
+      "paper_title": "Gain-of-function RAF1 mutations cause Noonan and LEOPARD syndromes with hypertrophic cardiomyopathy."
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "audit_date_utc": "2026-12-07T07:25:17Z",
+  "raw_query_hits": 77,
+  "unique_nct_count": 67,
+  "excluded_nonmatching_hits": [
+    {
+      "agent": "tovorafenib",
+      "nct_id": "NCT01690520"
+    },
+    {
+      "agent": "tovorafenib",
+      "nct_id": "NCT01980706"
+    },
+    {
+      "agent": "tovorafenib",
+      "nct_id": "NCT07635992"
+    },
+    {
+      "agent": "tovorafenib",
+      "nct_id": "NCT06186622"
+    },
+    {
+      "agent": "tovorafenib",
+      "nct_id": "NCT00995059"
+    },
+    {
+      "agent": "tovorafenib",
+      "nct_id": "NCT01175785"
+    },
+    {
+      "agent": "tovorafenib",
+      "nct_id": "NCT00719888"
+    }
+  ],
+  "eligible_agent_study_hits": 70,
+  "duplicate_hits_removed": 3,
+  "overlapping_multi_agent_ncts_count": 3,
+  "overlapping_multi_agent_ncts": [
+    {
+      "nct_id": "NCT02974725",
+      "agents": "naporafenib; rineterkib",
+      "phases": "PHASE1",
+      "status": "TERMINATED",
+      "title": "A Phase Ib Study of LXH254-centric Combinations in NSCLC or Melanoma"
+    },
+    {
+      "nct_id": "NCT04294160",
+      "agents": "naporafenib; rineterkib",
+      "phases": "PHASE1",
+      "status": "TERMINATED",
+      "title": "A Study of Select Drug Combinations in Adult Patients With Advanced/Metastatic BRAF V600 Colorectal Cancer"
+    },
+    {
+      "nct_id": "NCT04417621",
+      "agents": "naporafenib; rineterkib",
+      "phases": "PHASE2",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "title": "Study of Efficacy and Safety of LXH254 Combinations in Patients With Previously Treated Unresectable or Metastatic Melanoma"
+    }
+  ],
+  "interventional_count": 66,
+  "observational_or_expanded_count": 1,
+  "active_or_recruiting_count": 40,
+  "phase3_count": 3,
+  "healthy_volunteer_studies_count": 1,
+  "actual_enrollment_sum": 2883,
+  "estimated_enrollment_sum": 3251,
+  "total_enrollment_sum": 6134,
+  "per_agent_summary": [
+    {
+      "agent": "tovorafenib",
+      "mechanism_class": "Type II Pan-RAF Dimer Inhibitor",
+      "unique_ncts": 15,
+      "active_recruiting_n": 8,
+      "phase3_n": 1,
+      "interventional_n": 14,
+      "observational_or_expanded_n": 1,
+      "healthy_volunteer_n": 0,
+      "actual_enrollment_sum": 787,
+      "estimated_enrollment_sum": 466,
+      "total_enrollment_sum": 1253,
+      "shared_with_other_audited_agents_n": 0
+    },
+    {
+      "agent": "naporafenib",
+      "mechanism_class": "Type II Pan-RAF Dimer Inhibitor",
+      "unique_ncts": 7,
+      "active_recruiting_n": 4,
+      "phase3_n": 1,
+      "interventional_n": 7,
+      "observational_or_expanded_n": 0,
+      "healthy_volunteer_n": 0,
+      "actual_enrollment_sum": 908,
+      "estimated_enrollment_sum": 0,
+      "total_enrollment_sum": 908,
+      "shared_with_other_audited_agents_n": 3
+    },
+    {
+      "agent": "belvarafenib",
+      "mechanism_class": "Type II Pan-RAF Dimer Inhibitor",
+      "unique_ncts": 7,
+      "active_recruiting_n": 4,
+      "phase3_n": 0,
+      "interventional_n": 7,
+      "observational_or_expanded_n": 0,
+      "healthy_volunteer_n": 0,
+      "actual_enrollment_sum": 350,
+      "estimated_enrollment_sum": 995,
+      "total_enrollment_sum": 1345,
+      "shared_with_other_audited_agents_n": 0
+    },
+    {
+      "agent": "exarafenib",
+      "mechanism_class": "Type II Pan-RAF Dimer Inhibitor",
+      "unique_ncts": 1,
+      "active_recruiting_n": 1,
+      "phase3_n": 0,
+      "interventional_n": 1,
+      "observational_or_expanded_n": 0,
+      "healthy_volunteer_n": 0,
+      "actual_enrollment_sum": 0,
+      "estimated_enrollment_sum": 400,
+      "total_enrollment_sum": 400,
+      "shared_with_other_audited_agents_n": 0
+    },
+    {
+      "agent": "avutometinib",
+      "mechanism_class": "Allosteric RAF/MEK Clamp",
+      "unique_ncts": 32,
+      "active_recruiting_n": 23,
+      "phase3_n": 1,
+      "interventional_n": 32,
+      "observational_or_expanded_n": 0,
+      "healthy_volunteer_n": 1,
+      "actual_enrollment_sum": 464,
+      "estimated_enrollment_sum": 1390,
+      "total_enrollment_sum": 1854,
+      "shared_with_other_audited_agents_n": 0
+    },
+    {
+      "agent": "rineterkib",
+      "mechanism_class": "ERK1/2 Inhibitor (Pan-RAF Combo Comparator)",
+      "unique_ncts": 5,
+      "active_recruiting_n": 1,
+      "phase3_n": 0,
+      "interventional_n": 5,
+      "observational_or_expanded_n": 0,
+      "healthy_volunteer_n": 0,
+      "actual_enrollment_sum": 607,
+      "estimated_enrollment_sum": 0,
+      "total_enrollment_sum": 607,
+      "shared_with_other_audited_agents_n": 3
+    },
+    {
+      "agent": "lifirafenib",
+      "mechanism_class": "RAF Dimer / EGFR Inhibitor",
+      "unique_ncts": 3,
+      "active_recruiting_n": 0,
+      "phase3_n": 0,
+      "interventional_n": 3,
+      "observational_or_expanded_n": 0,
+      "healthy_volunteer_n": 0,
+      "actual_enrollment_sum": 264,
+      "estimated_enrollment_sum": 0,
+      "total_enrollment_sum": 264,
+      "shared_with_other_audited_agents_n": 0
+    }
+  ]
+}
