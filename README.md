@@ -1,5 +1,7 @@
 # Geometry of the 14-3-3/C-RAF molecular-glue interface
 
+Not yet passed internal AI review.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24920538.svg)](https://doi.org/10.5281/zenodo.24920538)
 
 A retrospective analysis of 19 deposited structures, eight unassayed molecular graphs and public clinical and genetic records. The [manuscript](CRAF_14_3_3_Molecular_Glue_Preprint.md) and [print PDF](CRAF_14_3_3_Molecular_Glue_Preprint.pdf) credit the prior experimental work and document the coordinate and report definitions behind each result.
